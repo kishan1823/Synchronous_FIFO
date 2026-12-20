@@ -1,0 +1,7 @@
+SIM/fifo_sim
+SIM/*.vcd
+*.vvp
+*.out
+.vscode/
+.DS_Store
+Thumbs.db
