@@ -151,3 +151,8 @@ The waveform shows the underflow pulse on an empty read request, the overflow pu
 ## 9. Summary
 
 This project demonstrates synchronous FIFO RTL design, circular pointer management, occupancy tracking, status and error logic, and self-checking functional verification using Icarus Verilog and GTKWave.
+
+## 10. Author
+
+**Kishan**
+
